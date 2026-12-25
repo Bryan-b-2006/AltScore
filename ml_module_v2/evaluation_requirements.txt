@@ -1,0 +1,4 @@
+# Extra packages for model_evaluation_report.py and roc_analysis.py
+-r requirements.txt
+matplotlib>=3.5.0
+seaborn>=0.11.0

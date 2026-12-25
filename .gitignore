@@ -1,0 +1,37 @@
+# Node
+node_modules/
+dist/
+server/public/
+*.tsbuildinfo
+vite.config.ts.*
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Generated ML artefacts (rebuild with dataset_generator.py and train_model.py)
+ml_module_v2/data/
+ml_module_v2/models/
+*.pkl
+ml_module_v2/*.png
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Logs, editors, OS
+*.log
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
